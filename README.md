@@ -2,7 +2,29 @@
 
 用 Blender 制作二次元赛璐璐角色动画和音乐短片。仓库收录《第10001次约会》制作中使用的场景、动作重定向、表情控制、分色着色、摄影、转场与动态排字工具。
 
-![酒馆试渲](docs/tavern.png)
+[场景模型](models/)　 /　 [角色接入](docs/character.md)　 /　 [素材库](assets/)　 /　 [制作技能](.agents/skills/)　 /　 [渲染脚本](tools/render.py)
+
+![万魔殿正面全景](docs/bar.png)
+
+## 角色渲染
+
+<img src="docs/portrait-a.png" width="49%" alt="吧台侧光"> <img src="docs/portrait-b.png" width="49%" alt="对侧近景">
+
+<img src="docs/front.png" width="49%" alt="正面造型"> <img src="docs/profile.png" width="49%" alt="斜侧造型">
+
+![玩家坐席看向吧台](docs/seat.png)
+
+角色展示采用 [xxxlan 的 Femme Soule over Lady Geist](https://gamebanana.com/mods/756994) 导入版的独立造型渲染，原模型标注 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)。这里只展示模型外观，仓库不提供角色模型下载。
+
+## 场景与材质
+
+<img src="docs/arches.png" width="49%" alt="拱柜和吧台"> <img src="docs/player.png" width="49%" alt="铜制留声机">
+
+<img src="docs/watch.png" width="49%" alt="黄铜镂空怀表"> <img src="docs/keys.png" width="49%" alt="金银钥匙">
+
+<img src="docs/tray.png" width="49%" alt="酒瓶、杯与托盘"> <img src="docs/glass.png" width="49%" alt="玻璃和酒液近摄">
+
+以上为模型审阅阶段的独立静帧。展示用的酒标等贴图与公开工程内的占位材质有差异。
 
 ## 先渲染一张图
 

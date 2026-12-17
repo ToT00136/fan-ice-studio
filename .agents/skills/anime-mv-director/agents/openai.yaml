@@ -1,0 +1,4 @@
+interface:
+  display_name: "二次元图片 MV 导演"
+  short_description: "按音乐设计人物动作，编排逐帧画稿、手书表演、插画 PV 和歌词"
+  default_prompt: "用 $anime-mv-director 为这首歌做一段二次元手书。先画出人物的关键动作和表情变化，单独看角色表演，再合成场景和声音。"

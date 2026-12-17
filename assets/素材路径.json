@@ -1,0 +1,108 @@
+{
+  "surfaces": [
+    {
+      "name": "paper001",
+      "color": "材质/paper001/color.jpg",
+      "normal": "材质/paper001/normal.jpg",
+      "arm": "材质/paper001/arm.png"
+    },
+    {
+      "name": "bamboo_veneer",
+      "color": "材质/bamboo_veneer/color.jpg",
+      "normal": "材质/bamboo_veneer/normal.jpg",
+      "arm": "材质/bamboo_veneer/arm.jpg"
+    },
+    {
+      "name": "quatrefoil_jacquard",
+      "color": "材质/quatrefoil_jacquard/color.jpg",
+      "normal": "材质/quatrefoil_jacquard/normal.jpg",
+      "arm": "材质/quatrefoil_jacquard/arm.jpg"
+    },
+    {
+      "name": "wood_table001",
+      "color": "材质/wood_table001/color.jpg",
+      "normal": "材质/wood_table001/normal.jpg",
+      "arm": "材质/wood_table001/arm.jpg"
+    },
+    {
+      "name": "brass_candleholders",
+      "color": "材质/brass_candleholders/color.png",
+      "normal": "材质/brass_candleholders/normal.png",
+      "arm": "材质/brass_candleholders/arm.png"
+    },
+    {
+      "name": "crepe_satin",
+      "color": "材质/crepe_satin/color.jpg",
+      "normal": "材质/crepe_satin/normal.jpg",
+      "arm": "材质/crepe_satin/arm.jpg"
+    },
+    {
+      "name": "lacquered_cherry_wood",
+      "color": "材质/lacquered_cherry_wood/color.jpg",
+      "normal": "材质/lacquered_cherry_wood/normal.jpg",
+      "arm": "材质/lacquered_cherry_wood/arm.jpg"
+    },
+    {
+      "name": "dark_wood",
+      "color": "材质/dark_wood/color.jpg",
+      "normal": "材质/dark_wood/normal.jpg",
+      "arm": "材质/dark_wood/arm.jpg"
+    },
+    {
+      "name": "flamed_black_veneer",
+      "color": "材质/flamed_black_veneer/color.jpg",
+      "normal": "材质/flamed_black_veneer/normal.jpg",
+      "arm": "材质/flamed_black_veneer/arm.jpg"
+    },
+    {
+      "name": "slate_floor_02",
+      "color": "材质/slate_floor_02/color.jpg",
+      "normal": "材质/slate_floor_02/normal.jpg",
+      "arm": "材质/slate_floor_02/arm.jpg"
+    },
+    {
+      "name": "cotton_jersey",
+      "color": "材质/cotton_jersey/color.jpg",
+      "normal": "材质/cotton_jersey/normal.jpg",
+      "arm": "材质/cotton_jersey/arm.jpg"
+    },
+    {
+      "name": "rough_linen",
+      "color": "材质/rough_linen/color.jpg",
+      "normal": "材质/rough_linen/normal.jpg",
+      "arm": "材质/rough_linen/arm.jpg"
+    },
+    {
+      "name": "paper002",
+      "color": "材质/paper002/color.jpg",
+      "normal": "材质/paper002/normal.jpg",
+      "arm": "材质/paper002/arm.png"
+    },
+    {
+      "name": "porcelain001",
+      "color": "材质/porcelain001/color.jpg",
+      "normal": "材质/porcelain001/normal.jpg",
+      "arm": "材质/porcelain001/arm.png"
+    }
+  ],
+  "motion": {
+    "q_idle_loop": "动作/q_idle_loop.npz",
+    "q_idle_talking_loop": "动作/q_idle_talking_loop.npz",
+    "q_interact": "动作/q_interact.npz",
+    "q_pickup_table": "动作/q_pickup_table.npz",
+    "q_walk_loop": "动作/q_walk_loop.npz",
+    "q_walk_formal_loop": "动作/q_walk_formal_loop.npz",
+    "q_dance_loop": "动作/q_dance_loop.npz",
+    "q_sitting_enter": "动作/q_sitting_enter.npz",
+    "q_sitting_exit": "动作/q_sitting_exit.npz",
+    "q_sitting_idle_loop": "动作/q_sitting_idle_loop.npz",
+    "q_sitting_talking_loop": "动作/q_sitting_talking_loop.npz",
+    "q_crouch_idle_loop": "动作/q_crouch_idle_loop.npz",
+    "cmu_36_02": "动作/cmu_36_02.npz",
+    "cmu_79_43": "动作/cmu_79_43.npz",
+    "cmu_80_69": "动作/cmu_80_69.npz",
+    "cmu_141_16": "动作/cmu_141_16.npz",
+    "style_neutral_fw": "动作/style_neutral_fw.npz",
+    "style_neutral_sw": "动作/style_neutral_sw.npz"
+  }
+}

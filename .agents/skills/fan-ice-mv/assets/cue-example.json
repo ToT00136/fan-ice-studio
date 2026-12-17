@@ -1,0 +1,140 @@
+{
+  "title": "STAY THE NIGHT · 末班车",
+  "bpm": 123,
+  "offset_sec": 0,
+  "duration_sec": 41,
+  "fps": 60,
+  "shots": [
+    {
+      "name": "候车"
+    },
+    {
+      "beat": 4,
+      "transition_beats": 2.08,
+      "transition": "clock",
+      "name": "钟面开场",
+      "note": "引子里的脆响对应秒针。歌名排在表盘两圈，刻度打开后，视线落到站台透视线的尽头。",
+      "poster_sec": 2.3771
+    },
+    {
+      "beat": 8,
+      "transition_beats": 1.48,
+      "transition": "window",
+      "name": "车窗掠过",
+      "note": "车窗和黄铜门柱沿列车的行驶方向擦过镜头，把站台远景带到梵·醺儿脸前。",
+      "poster_sec": 4.4785
+    },
+    {
+      "beat": 12,
+      "transition_beats": 1.832,
+      "transition": "eye",
+      "name": "目光交接",
+      "note": "粉发角色先眨眼，瞳孔的星芒在眼睑抬起后扩大。眼里的亮点接到对方回头时的灯。",
+      "poster_sec": 5.8693
+    },
+    {
+      "beat": 16,
+      "transition_beats": 2.128,
+      "transition": "drop",
+      "name": "第一滴雨",
+      "note": "文字沿肩背转出。雨声进入，画面先在水波里折射，下一镜的字已经投在湿地上。",
+      "poster_sec": 8.6898
+    },
+    {
+      "beat": 20,
+      "transition_beats": 1.78,
+      "transition": "canopy",
+      "name": "红伞变室内",
+      "note": "伞面占满画面时，沿十二道伞骨换场。下一句，两人已经坐到一张沙发上。",
+      "poster_sec": 10.379
+    },
+    {
+      "beat": 24,
+      "transition_beats": 1.818,
+      "transition": "steam",
+      "name": "杯口蒸汽",
+      "note": "热气从两只杯子往上走，盖住窗框，露出即将靠站的车厢。",
+      "poster_sec": 11.0527
+    },
+    {
+      "beat": 28,
+      "transition_beats": 1.586,
+      "transition": "jamb",
+      "name": "对齐门框",
+      "note": "侧向跟拍缓下来，镜头转正，人物停在门框里，左右门板进入同一视角。",
+      "poster_sec": 14.0893
+    },
+    {
+      "beat": 32,
+      "transition_beats": 2.28,
+      "transition": "gate",
+      "name": "合门与重拍",
+      "note": "两个字分别跟随门板靠近。短暂停顿后，光从同一条缝里穿过，第一下重拍落在高架夜车上。",
+      "poster_sec": 15.0537
+    },
+    {
+      "beat": 36,
+      "transition_beats": 1.608,
+      "transition": "rail",
+      "name": "沿轨道抬头",
+      "note": "用夜车倾斜的窗灯和轨道引导下一次斜向跟拍，接到角色手腕甩出的金色轨迹。",
+      "poster_sec": 16.8624
+    },
+    {
+      "beat": 40,
+      "transition_beats": 2.874,
+      "transition": "twins",
+      "name": "双色对转",
+      "note": "同一段旋律交给另一人。蓝紫、象牙两块轮廓绕圆心滚动，眼睛分别落在两侧留白里。",
+      "poster_sec": 19.5298
+    },
+    {
+      "beat": 44,
+      "transition_beats": 1.854,
+      "transition": "prism",
+      "name": "镜片汇拢",
+      "note": "镜面跟着音色分开。两人原本各自握着的光线在同一个空间接上。",
+      "poster_sec": 22.0976
+    },
+    {
+      "beat": 48,
+      "transition_beats": 2.36,
+      "transition": "carousel",
+      "name": "钟盘变摩天轮",
+      "note": "牵手时两色光汇在中心。钟盘刻度向外扩，旋转方向延续到游乐场灯轮。",
+      "poster_sec": 24.6
+    },
+    {
+      "beat": 56,
+      "transition_beats": 2.112,
+      "transition": "reflection",
+      "name": "舞池翻成水面",
+      "note": "镜头升高，发亮的圆周纹在同一个位置变成水波，落脚激起下一圈波纹。",
+      "poster_sec": 28.4415
+    },
+    {
+      "beat": 64,
+      "transition_beats": 2.036,
+      "transition": "shard",
+      "name": "零点碎光",
+      "note": "零点从水面上方掠过。镜片把倒影拆成扇形，跟着下一次唱句在车顶拼合。",
+      "poster_sec": 31.2483
+    },
+    {
+      "beat": 72,
+      "transition_beats": 2.134,
+      "transition": "carriage",
+      "name": "末班车开走",
+      "note": "灯带从相反方向扫过，视角回到原来的站台。列车驶离，两人却都在原地。",
+      "poster_sec": 35.7873
+    },
+    {
+      "beat": 80,
+      "transition_beats": 2.55,
+      "transition": "dial",
+      "name": "时间回环",
+      "note": "留人的疑问有了回应。灯点重新排成刻度，最后的钟声回到开场构图。",
+      "poster_sec": 38.1859
+    }
+  ]
+}

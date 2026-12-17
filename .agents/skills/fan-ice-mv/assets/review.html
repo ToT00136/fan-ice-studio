@@ -1,0 +1,46 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>@@TITLE@@ · 转场索引</title>
+<style>
+:root{color-scheme:dark;--paper:#f7eedd;--brass:#f6c984;--mute:#afbbb5;--ink:#101a1e;--line:#314043}
+*{box-sizing:border-box}body{background:#0b1418;color:var(--paper);margin:0;font:15px/1.55 "Microsoft YaHei UI","PingFang SC",sans-serif}
+main{max-width:1220px;margin:auto;padding:22px 4vw}h1,h2,p{margin:0}header{border-top:2px solid var(--brass);border-bottom:1px solid var(--line);padding:15px 0;display:flex;align-items:center;justify-content:space-between;gap:20px}h1{font:normal clamp(22px,2.5vw,34px) Georgia,STZhongsong,serif;letter-spacing:.018em}
+small,time,.tag{font:12px/1.5 Consolas,monospace;letter-spacing:.09em;color:var(--brass)}.tag{white-space:nowrap}.layout{display:grid;grid-template-columns:1.32fr 1fr;align-items:start;gap:28px;padding-top:21px}
+video{display:block;width:100%;max-height:68vh;background:#060c0e;object-fit:contain;aspect-ratio:auto}button,label{font:inherit;cursor:pointer;color:inherit;background:none;border:0}button:focus-visible,label:focus-visible{outline:2px solid var(--brass)}.controls{display:flex;gap:13px;align-items:center;padding:13px 0;flex-wrap:wrap}.controls button,select{padding:7px 13px;border:1px solid #5b6866;border-radius:5px;font-size:14px}.controls button[aria-pressed=true],.controls button:hover{background:var(--brass);color:var(--ink);border-color:var(--brass)}
+select{color:var(--paper);background:var(--ink)}label{margin-left:auto;color:var(--mute);font-size:13px}label:hover{color:white}
+aside h2{font-size:16px;letter-spacing:.14em;font-weight:500;padding-bottom:13px}#list{display:grid;gap:3px;max-height:calc(68vh + 8px);overflow-y:auto;scrollbar-color:#506167 transparent;padding-right:5px}
+.cut{display:grid;grid-template-columns:66px 1fr auto;gap:15px;align-items:center;text-align:left;border-bottom:1px solid var(--line);border-left:3px solid transparent;padding:8px 12px}.cut:hover{background:#1c2a2f}.cut img{width:66px;height:60px;object-fit:cover}.cut strong{display:block;font-size:16px;font-weight:500;margin-bottom:2px}.cut small{color:var(--mute)}.cut[aria-current=true]{border-left-color:var(--brass);background:#233135}.cut[aria-current=true] strong{color:var(--brass)}
+#desc{color:#e8e8da;font-size:15px;line-height:1.78;margin-bottom:12px}#note{border-left:2px solid #897352;padding:2px 15px}#key{display:block;margin-bottom:5px}
+@media(max-width:800px){.layout{display:block}header{display:block}h1{padding-bottom:8px}main{padding:14px}video{max-height:56vh}aside{margin-top:24px}.cut strong{font-size:15px}.controls{gap:6px}.controls button,select{padding:7px 9px}}
+</style>
+<main><header><div><small>LOCAL SCREENING &nbsp; / &nbsp; 剪辑回看</small><h1>@@TITLE@@</h1></div><span class="tag">@@TEMPO@@ BPM &nbsp; · &nbsp; @@DURATION@@ 秒</span></header>
+<div class="layout"><section><video controls playsinline preload="metadata" src="@@TRACK@@"></video>
+<div class="controls"><button id="all" aria-pressed="true">播放整片</button><button id="repeat" aria-pressed="false">循环当前段</button><select id="speed" aria-label="播放速度"><option value="1">原速</option><option value=".5">半速</option><option value=".25">四分之一速</option></select><label tabindex="0" role="button" id="load">选择本地视频<input type="file" id="file" accept="video/*" hidden></label></div>
+<div id="note"><small id="key">按音乐回看</small><p id="desc">选择右侧镜头，从转场前的动作开始播放。可以切换半速，核对遮挡、文字落点和镜头方向。</p></div></section><aside><h2>转场索引</h2><div id="list"></div></aside></div></main>
+<script>
+const cuts=@@SHOTS@@, video=document.querySelector('video'), one=id=>document.getElementById(id);
+const number=i=>String(i).padStart(2,'0'), tc=s=>number(Math.floor(s/60))+':'+(s%60).toFixed(2).padStart(5,'0');
+let selected=0, looping=false, url;
+function info(i){selected=i;let item=cuts[i];one('key').textContent=tc(item.center)+'  ·  第 '+item.beat+' 拍  /  '+item.mode;one('desc').textContent=item.note||item.name;document.querySelectorAll('.cut').forEach((a,k)=>a.setAttribute('aria-current',String(k===i)))}
+function setLoop(value){looping=value;one('repeat').setAttribute('aria-pressed',String(value));one('all').setAttribute('aria-pressed',String(!value))}
+function play(time){video.currentTime=time;video.playbackRate=Number(one('speed').value);video.play().catch(()=>one('desc').textContent='请把索引和成片放在同一目录，或选择本地视频。')}
+cuts.forEach((item,i)=>{
+ const el=document.createElement('button');el.className='cut';
+ let img=document.createElement('img');img.alt='';img.src='data:image/jpeg;base64,'+item.image;
+ let text=document.createElement('span'),big=document.createElement('strong'),small=document.createElement('small'),stamp=document.createElement('time');
+ big.textContent=number(item.id)+'  '+item.name;small.textContent=item.mode;stamp.textContent=tc(item.center);
+ text.append(big,small);el.append(img,text,stamp);el.onclick=()=>{info(i);setLoop(true);play(item.start)};one('list').append(el)
+});
+one('all').onclick=()=>{setLoop(false);play(0)};
+one('repeat').onclick=()=>{setLoop(!looping);if(looping){info(selected);play(cuts[selected].start)}};
+one('speed').onchange=e=>video.playbackRate=Number(e.target.value);
+one('load').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();one('file').click()}};
+one('file').onchange=e=>{if(!e.target.files.length)return;if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(e.target.files[0]);video.src=url;setLoop(false);play(0)};
+video.addEventListener('error',()=>{one('desc').textContent='请把视频和索引放在同一目录，或点「选择本地视频」载入成片。'});
+function update(){
+ if(!video.paused&&video.readyState>=2){
+   if(looping){if(video.currentTime>=cuts[selected].end-.008)video.currentTime=cuts[selected].start}
+   else{let i=0;while(i<cuts.length-1&&video.currentTime>=cuts[i+1].start)i++;if(i!==selected||!document.querySelector('[aria-current=true]'))info(i)}
+ }
+ requestAnimationFrame(update)
+}
+video.onended=()=>{if(looping)play(cuts[selected].start)};update();
+</script></html>

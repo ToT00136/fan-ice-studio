@@ -1,0 +1,4 @@
+interface:
+  display_name: "梵 · ICE 音乐影像制作约定"
+  short_description: "按既有角色模型、材质库与音乐叙事约定设计转场、动态排字和角色表演"
+  default_prompt: "使用 $fan-ice-mv，先复核我们确认的要求，再按本次歌曲与篇幅设计并制作梵的音乐视频。"

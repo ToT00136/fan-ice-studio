@@ -1,0 +1,10 @@
+local/
+__pycache__/
+*.pyc
+*.blend1
+*.blend2
+*.mp4
+*.flac
+*.wav
+.env*
+*.local.*

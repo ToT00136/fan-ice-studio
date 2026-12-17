@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Paper 001 / 白色纸纤维",
+    "color": "paper001/color.jpg",
+    "normal": "paper001/normal.jpg",
+    "arm": "paper001/arm.png"
+  },
+  {
+    "name": "Bamboo Veneer / 竹篾",
+    "color": "bamboo_veneer/color.jpg",
+    "normal": "bamboo_veneer/normal.jpg",
+    "arm": "bamboo_veneer/arm.jpg"
+  },
+  {
+    "name": "Quatrefoil Jacquard / 提花",
+    "color": "quatrefoil_jacquard/color.jpg",
+    "normal": "quatrefoil_jacquard/normal.jpg",
+    "arm": "quatrefoil_jacquard/arm.jpg"
+  },
+  {
+    "name": "Wood Table 001 / 木面",
+    "color": "wood_table001/color.jpg",
+    "normal": "wood_table001/normal.jpg",
+    "arm": "wood_table001/arm.jpg"
+  },
+  {
+    "name": "Brass / 黄铜图集裁片",
+    "color": "brass_candleholders/color.png",
+    "normal": "brass_candleholders/normal.png",
+    "arm": "brass_candleholders/arm.png"
+  },
+  {
+    "name": "Crepe Satin / 细缎",
+    "color": "crepe_satin/color.jpg",
+    "normal": "crepe_satin/normal.jpg",
+    "arm": "crepe_satin/arm.jpg"
+  },
+  {
+    "name": "Lacquered Cherry Wood / 红色亮漆木",
+    "color": "lacquered_cherry_wood/color.jpg",
+    "normal": "lacquered_cherry_wood/normal.jpg",
+    "arm": "lacquered_cherry_wood/arm.jpg"
+  },
+  {
+    "name": "Dark Wood / 深色木",
+    "color": "dark_wood/color.jpg",
+    "normal": "dark_wood/normal.jpg",
+    "arm": "dark_wood/arm.jpg"
+  },
+  {
+    "name": "Flamed Black Veneer / 黑色木皮",
+    "color": "flamed_black_veneer/color.jpg",
+    "normal": "flamed_black_veneer/normal.jpg",
+    "arm": "flamed_black_veneer/arm.jpg"
+  },
+  {
+    "name": "Slate Floor 02 / 青石地面",
+    "color": "slate_floor_02/color.jpg",
+    "normal": "slate_floor_02/normal.jpg",
+    "arm": "slate_floor_02/arm.jpg"
+  },
+  {
+    "name": "Cotton Jersey / 细针织",
+    "color": "cotton_jersey/color.jpg",
+    "normal": "cotton_jersey/normal.jpg",
+    "arm": "cotton_jersey/arm.jpg"
+  },
+  {
+    "name": "Rough Linen / 粗麻布",
+    "color": "rough_linen/color.jpg",
+    "normal": "rough_linen/normal.jpg",
+    "arm": "rough_linen/arm.jpg"
+  },
+  {
+    "name": "Paper 002 / 牛皮纸",
+    "color": "paper002/color.jpg",
+    "normal": "paper002/normal.jpg",
+    "arm": "paper002/arm.png"
+  },
+  {
+    "name": "Porcelain 001 / 白瓷",
+    "color": "porcelain001/color.jpg",
+    "normal": "porcelain001/normal.jpg",
+    "arm": "porcelain001/arm.png"
+  }
+]

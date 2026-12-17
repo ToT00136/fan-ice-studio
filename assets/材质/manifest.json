@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "path_base": "manifest directory",
+  "surfaces": [
+    {
+      "id": "paper001",
+      "name": "Paper 001 / 白色纸纤维",
+      "color": "paper001/color.jpg",
+      "normal": "paper001/normal.jpg",
+      "arm": "paper001/arm.png",
+      "provider": "ambientCG",
+      "source": "https://ambientcg.com/view?id=Paper001",
+      "author": "ambientCG",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": " ARM 由白色 AO、原始粗糙度、零金属度合成。",
+      "preview": "paper001/preview.jpg"
+    },
+    {
+      "id": "bamboo_veneer",
+      "name": "Bamboo Veneer / 竹篾",
+      "color": "bamboo_veneer/color.jpg",
+      "normal": "bamboo_veneer/normal.jpg",
+      "arm": "bamboo_veneer/arm.jpg",
+      "provider": "Poly Haven",
+      "source": "https://polyhaven.com/a/bamboo_veneer",
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": "Color 为 sRGB，Normal 为 OpenGL 切线法线，ARM 为线性 RGB 的 AO、粗糙度、金属度。",
+      "preview": "bamboo_veneer/preview.jpg"
+    },
+    {
+      "id": "quatrefoil_jacquard",
+      "name": "Quatrefoil Jacquard / 提花",
+      "color": "quatrefoil_jacquard/color.jpg",
+      "normal": "quatrefoil_jacquard/normal.jpg",
+      "arm": "quatrefoil_jacquard/arm.jpg",
+      "provider": "Poly Haven",
+      "source": "https://polyhaven.com/a/quatrefoil_jacquard_fabric",
+      "author": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": "Color 为 sRGB，Normal 为 OpenGL 切线法线，ARM 为线性 RGB 的 AO、粗糙度、金属度。",
+      "preview": "quatrefoil_jacquard/preview.jpg"
+    },
+    {
+      "id": "wood_table001",
+      "name": "Wood Table 001 / 木面",
+      "color": "wood_table001/color.jpg",
+      "normal": "wood_table001/normal.jpg",
+      "arm": "wood_table001/arm.jpg",
+      "provider": "Poly Haven",
+      "source": "https://polyhaven.com/a/wood_table_001",
+      "author": {
+        "Dimitrios Savva": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": "Color 为 sRGB，Normal 为 OpenGL 切线法线，ARM 为线性 RGB 的 AO、粗糙度、金属度。",
+      "preview": "wood_table001/preview.jpg"
+    },
+    {
+      "id": "brass_candleholders",
+      "name": "Brass / 黄铜图集裁片",
+      "color": "brass_candleholders/color.png",
+      "normal": "brass_candleholders/normal.png",
+      "arm": "brass_candleholders/arm.png",
+      "provider": "Poly Haven",
+      "source": "https://polyhaven.com/a/brass_candleholders",
+      "author": "Tina",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": "从烛台图集的无纹饰区域裁切并镜像平铺，法线镜像方向已修正。 底色按黄铜色调校，金属度设为 1。",
+      "preview": "brass_candleholders/preview.jpg"
+    },
+    {
+      "id": "crepe_satin",
+      "name": "Crepe Satin / 细缎",
+      "color": "crepe_satin/color.jpg",
+      "normal": "crepe_satin/normal.jpg",
+      "arm": "crepe_satin/arm.jpg",
+      "provider": "Poly Haven",
+      "source": "https://polyhaven.com/a/crepe_satin",
+      "author": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": " 作为非金属织物使用，金属度设为 0，原始贴图保留在下载目录。",
+      "preview": "crepe_satin/preview.jpg"
+    },
+    {
+      "id": "lacquered_cherry_wood",
+      "name": "Lacquered Cherry Wood / 红色亮漆木",
+      "color": "lacquered_cherry_wood/color.jpg",
+      "normal": "lacquered_cherry_wood/normal.jpg",
+      "arm": "lacquered_cherry_wood/arm.jpg",
+      "provider": "Poly Haven",
+      "source": "https://polyhaven.com/a/lacquered_cherry_wood",
+      "author": {
+        "Jenelle van Heerden": "Scanning",
+        "Rico Cilliers": "Processing"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": " 底色调为暗红漆木色，保留原始法线及粗糙度。",
+      "preview": "lacquered_cherry_wood/preview.jpg"
+    },
+    {
+      "id": "dark_wood",
+      "name": "Dark Wood / 深色木",
+      "color": "dark_wood/color.jpg",
+      "normal": "dark_wood/normal.jpg",
+      "arm": "dark_wood/arm.jpg",
+      "provider": "Poly Haven",
+      "source": "https://polyhaven.com/a/dark_wood",
+      "author": {
+        "Dario Barresi": "Baking",
+        "Dimitrios Savva": "Photography",
+        "Rico Cilliers": "Tiling"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": "Color 为 sRGB，Normal 为 OpenGL 切线法线，ARM 为线性 RGB 的 AO、粗糙度、金属度。",
+      "preview": "dark_wood/preview.jpg"
+    },
+    {
+      "id": "flamed_black_veneer",
+      "name": "Flamed Black Veneer / 黑色木皮",
+      "color": "flamed_black_veneer/color.jpg",
+      "normal": "flamed_black_veneer/normal.jpg",
+      "arm": "flamed_black_veneer/arm.jpg",
+      "provider": "Poly Haven",
+      "source": "https://polyhaven.com/a/flamed_black_veneer",
+      "author": {
+        "Jenelle van Heerden": "All"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": "Color 为 sRGB，Normal 为 OpenGL 切线法线，ARM 为线性 RGB 的 AO、粗糙度、金属度。",
+      "preview": "flamed_black_veneer/preview.jpg"
+    },
+    {
+      "id": "slate_floor_02",
+      "name": "Slate Floor 02 / 青石地面",
+      "color": "slate_floor_02/color.jpg",
+      "normal": "slate_floor_02/normal.jpg",
+      "arm": "slate_floor_02/arm.jpg",
+      "provider": "Poly Haven",
+      "source": "https://polyhaven.com/a/slate_floor_02",
+      "author": {
+        "Dimitrios Savva": "All"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": " 原始棕色板岩底色调为青灰色，保留原始法线及粗糙度。",
+      "preview": "slate_floor_02/preview.jpg"
+    },
+    {
+      "id": "cotton_jersey",
+      "name": "Cotton Jersey / 细针织",
+      "color": "cotton_jersey/color.jpg",
+      "normal": "cotton_jersey/normal.jpg",
+      "arm": "cotton_jersey/arm.jpg",
+      "provider": "Poly Haven",
+      "source": "https://polyhaven.com/a/cotton_jersey",
+      "author": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": "Color 为 sRGB，Normal 为 OpenGL 切线法线，ARM 为线性 RGB 的 AO、粗糙度、金属度。",
+      "preview": "cotton_jersey/preview.jpg"
+    },
+    {
+      "id": "rough_linen",
+      "name": "Rough Linen / 粗麻布",
+      "color": "rough_linen/color.jpg",
+      "normal": "rough_linen/normal.jpg",
+      "arm": "rough_linen/arm.jpg",
+      "provider": "Poly Haven",
+      "source": "https://polyhaven.com/a/rough_linen",
+      "author": {
+        "colormass": "Photography",
+        "Rico Cilliers": "Processing"
+      },
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": "Color 为 sRGB，Normal 为 OpenGL 切线法线，ARM 为线性 RGB 的 AO、粗糙度、金属度。",
+      "preview": "rough_linen/preview.jpg"
+    },
+    {
+      "id": "paper002",
+      "name": "Paper 002 / 牛皮纸",
+      "color": "paper002/color.jpg",
+      "normal": "paper002/normal.jpg",
+      "arm": "paper002/arm.png",
+      "provider": "ambientCG",
+      "source": "https://ambientcg.com/view?id=Paper002",
+      "author": "ambientCG",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": " ARM 由白色 AO、原始粗糙度、零金属度合成。",
+      "preview": "paper002/preview.jpg"
+    },
+    {
+      "id": "porcelain001",
+      "name": "Porcelain 001 / 白瓷",
+      "color": "porcelain001/color.jpg",
+      "normal": "porcelain001/normal.jpg",
+      "arm": "porcelain001/arm.png",
+      "provider": "ambientCG",
+      "source": "https://ambientcg.com/view?id=Porcelain001",
+      "author": "ambientCG",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "channel_notes": " ARM 由白色 AO、原始粗糙度、零金属度合成。",
+      "preview": "porcelain001/preview.jpg"
+    }
+  ]
+}

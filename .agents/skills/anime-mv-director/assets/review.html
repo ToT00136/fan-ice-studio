@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#eaf3ef">
+<title>@@TITLE@@ · PV 回看</title>
+<style>
+:root{color-scheme:light;--paper:#f4f4ed;--white:#fffef9;--ink:#152a34;--muted:#647982;--sea:#287e91;--sea-deep:#164b60;--line:#cedbd7;--red:#d64e43;--mist:#dfebe7;--shadow:0 14px 42px #18374112}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 "Microsoft YaHei UI","PingFang SC",system-ui,sans-serif;min-height:100vh}
+main{max-width:1460px;padding:28px clamp(16px,4vw,60px) 48px;margin:auto}
+header{position:relative;display:flex;align-items:end;justify-content:space-between;gap:24px;padding:14px 0 20px;border-top:3px solid var(--sea-deep);border-bottom:1px solid var(--line)}
+.eyebrow,.tag,.meta,.stamp{font:11px/1.5 ui-monospace,"Cascadia Code",Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--sea)}
+h1{font:500 clamp(27px,4.3vw,49px)/1.1 Georgia,"Noto Serif CJK SC","Songti SC",serif;letter-spacing:.025em;margin:7px 0 0;max-width:900px;overflow-wrap:anywhere}
+.tag{white-space:nowrap;color:var(--muted);text-align:right}.tag b{display:block;color:var(--sea-deep);font-weight:500;font-size:13px;letter-spacing:.05em}
+.layout{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(310px,.88fr);gap:26px;padding-top:24px;align-items:start}
+.screen{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:10px;box-shadow:var(--shadow)}
+video{display:block;width:100%;max-height:min(70vh,780px);aspect-ratio:16/9;background:#122832;object-fit:contain;border-radius:8px}
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:13px 4px 5px}
+button,select{font:inherit;color:var(--ink);cursor:pointer}button:focus-visible,select:focus-visible,.clip:focus-visible{outline:3px solid #4a99a7;outline-offset:2px}
+.controls button,.controls select{background:var(--white);border:1px solid var(--line);border-radius:7px;padding:7px 12px;min-height:38px}
+.controls button:hover,.controls button[aria-pressed="true"]{background:var(--sea-deep);color:#fff;border-color:var(--sea-deep)}
+.controls .step{min-width:42px;font-size:18px;padding:4px 9px}.controls .speed{margin-left:auto;min-width:115px}
+.hint{color:var(--muted);font-size:12px;padding:10px 5px 2px;display:flex;gap:8px;align-items:start}.hint i{width:7px;height:7px;margin-top:6px;background:var(--red);border-radius:50%;flex:none}
+.caption{margin:16px 4px 2px;padding:4px 14px 5px 17px;border-left:2px solid var(--red);min-height:75px}
+.caption .meta{display:block;margin-bottom:5px}.caption p{margin:0;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere}
+aside{position:sticky;top:14px}.list-head{display:flex;align-items:baseline;justify-content:space-between;padding:1px 2px 10px}.list-head h2{font:500 18px/1.2 Georgia,"Noto Serif CJK SC","Songti SC",serif;margin:0;letter-spacing:.04em}.list-head span{font:11px ui-monospace,Consolas,monospace;color:var(--muted)}
+#list{display:grid;gap:8px;max-height:calc(100vh - 100px);overflow:auto;padding:2px 5px 5px 2px;scrollbar-color:#b9cbc8 transparent}
+.clip{width:100%;display:grid;grid-template-columns:126px minmax(0,1fr) 46px;gap:12px;align-items:center;text-align:left;padding:8px;background:#ffffffa8;border:1px solid var(--line);border-radius:10px;transition:background .15s,border-color .15s,transform .15s;cursor:pointer}
+.clip:hover{background:var(--white);border-color:#82adb0;transform:translateY(-1px)}.clip[aria-current="true"]{background:#e2eeea;border-color:var(--sea);box-shadow:inset 3px 0 var(--sea)}
+.clip img{display:block;width:126px;aspect-ratio:16/9;object-fit:cover;background:var(--mist);border-radius:6px}.clip-copy{min-width:0}.clip strong{display:block;font-size:14px;line-height:1.35;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.clip small{display:block;color:var(--muted);font-size:11px;margin-top:5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.clip .stamp{text-align:right;letter-spacing:0;color:var(--sea-deep);font-size:11px}
+.empty{color:var(--muted);padding:20px}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:950px){main{padding:18px 16px 32px}.layout{grid-template-columns:1fr;gap:23px}aside{position:static}.clip{grid-template-columns:minmax(100px,22vw) minmax(0,1fr) 48px}.clip img{width:100%}#list{max-height:55vh}}
+@media(max-width:520px){header{align-items:start;display:block}h1{font-size:31px}.tag{text-align:left;margin-top:10px}.tag b{display:inline;margin-right:7px}.screen{padding:7px}.controls{gap:6px}.controls button,.controls select{padding:6px 9px;min-height:36px}.controls .speed{margin-left:0}.hint{font-size:11px}.clip{grid-template-columns:98px minmax(0,1fr) 43px;gap:9px;padding:6px}.clip img{width:98px}.clip strong{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div><div class="eyebrow">ANIME MV · LOCAL REVIEW</div><h1>@@TITLE@@</h1></div>
+    <div class="tag"><b>@@FPS@@ FPS</b>@@DURATION@@ SEC</div>
+  </header>
+  <div class="layout">
+    <section>
+      <div class="screen">
+        <video id="movie" controls playsinline preload="metadata" src="@@VIDEO@@"></video>
+        <div class="controls" aria-label="播放控制">
+          <button id="all" type="button" aria-pressed="true">整片播放</button>
+          <button id="repeat" type="button" aria-pressed="false">循环此镜</button>
+          <button id="back" class="step" type="button" aria-label="后退一帧" title="后退一帧">‹</button>
+          <button id="forward" class="step" type="button" aria-label="前进一帧" title="前进一帧">›</button>
+          <label class="sr" for="speed">播放速度</label>
+          <select id="speed" class="speed" aria-label="播放速度">
+            <option value="1">1× 原速</option><option value="0.5">0.5× 半速</option><option value="0.25">0.25× 慢放</option>
+          </select>
+        </div>
+        <div class="hint"><i aria-hidden="true"></i><span>前后帧按钮按标称帧率微调时间。浏览器会尽量靠近目标，位置可能有少许偏差。</span></div>
+      </div>
+      <div class="caption"><span class="meta" id="position">选择右侧镜头回看</span><p id="note">缩略图取自成片。点击镜头可从转场入口前少许开始播放。</p></div>
+    </section>
+    <aside>
+      <div class="list-head"><h2>镜头索引</h2><span id="count"></span></div>
+      <div id="list"></div>
+    </aside>
+  </div>
+</main>
+<script>
+'use strict';
+const cuts=@@SHOTS@@, movie=document.getElementById('movie');
+const $=id=>document.getElementById(id), speed=$('speed'), list=$('list');
+const pad=n=>String(n).padStart(2,'0');
+function clock(seconds){const s=Math.max(0,Number(seconds)||0);return pad(Math.floor(s/60))+':'+(s%60).toFixed(2).padStart(5,'0')}
+let selected=-1, looping=false;
+movie.addEventListener('loadedmetadata',()=>{if(movie.videoWidth&&movie.videoHeight) movie.style.aspectRatio=movie.videoWidth+'/'+movie.videoHeight});
+function show(index){selected=index;const item=cuts[index];if(!item)return;
+  $('position').textContent=clock(item.center)+'  ·  帧 '+item.centerFrame+'  ·  '+item.transition+(item.section?'  /  '+item.section:'');
+  $('note').textContent=item.note||item.name;
+  list.querySelectorAll('.clip').forEach((el,i)=>el.setAttribute('aria-current',String(i===index)));
+}
+function setLoop(value){looping=value;$('repeat').setAttribute('aria-pressed',String(value));$('all').setAttribute('aria-pressed',String(!value))}
+function seekAndPlay(time){const end=Number.isFinite(movie.duration)?movie.duration:@@DURATION@@;
+  movie.currentTime=Math.min(Math.max(0,time),Math.max(0,end-0.001));movie.playbackRate=Number(speed.value);
+  const attempt=movie.play();if(attempt&&attempt.catch)attempt.catch(()=>{$('note').textContent='播放尚未开始，可点击播放器的播放按钮继续。'})}
+function seekFrame(delta){movie.pause();const fps=@@FPS@@;const base=Number.isFinite(movie.currentTime)?movie.currentTime:0;
+  movie.currentTime=Math.max(0,Math.min((movie.duration||@@DURATION@@)-.5/fps,(Math.floor(base*fps+1e-6)+delta+.25)/fps));}
+cuts.forEach((item,index)=>{
+  const button=document.createElement('button');button.type='button';button.className='clip';button.setAttribute('aria-current','false');
+  const image=document.createElement('img');image.src='data:image/jpeg;base64,'+item.image;image.alt='';image.loading=index>7?'lazy':'eager';
+  const copy=document.createElement('span');copy.className='clip-copy';
+  const title=document.createElement('strong');title.textContent=pad(item.id)+'  '+item.name;
+  const detail=document.createElement('small');detail.textContent=[item.section,item.transition].filter(Boolean).join(' · ');
+  const stamp=document.createElement('time');stamp.className='stamp';stamp.textContent=clock(item.center);
+  copy.append(title,detail);button.append(image,copy,stamp);
+  button.addEventListener('click',()=>{show(index);setLoop(true);seekAndPlay(item.loopStart)});list.append(button);
+});
+$('count').textContent=cuts.length+' SHOTS';
+if(!cuts.length){list.innerHTML='<p class="empty">没有可回看的镜头。</p>'}
+$('all').addEventListener('click',()=>{setLoop(false);seekAndPlay(0)});
+$('repeat').addEventListener('click',()=>{if(selected<0&&cuts.length)show(0);if(!cuts.length)return;setLoop(!looping);if(looping)seekAndPlay(cuts[selected].loopStart)});
+$('back').addEventListener('click',()=>seekFrame(-1));$('forward').addEventListener('click',()=>seekFrame(1));
+speed.addEventListener('change',()=>{movie.playbackRate=Number(speed.value)});
+movie.addEventListener('error',()=>{$('note').textContent='请将视频与回看页放在同一目录，并使用支持该视频格式的浏览器打开。'});
+function update(){
+  if(!movie.paused&&looping&&selected>=0&&movie.currentTime>=cuts[selected].end-.005){movie.currentTime=cuts[selected].loopStart}
+  if(!looping&&movie.readyState>0){let next=0;for(let i=1;i<cuts.length;i++){if(movie.currentTime>=cuts[i].center)next=i;else break}if(next!==selected)show(next)}
+  if(!movie.paused)requestAnimationFrame(update)
+}
+movie.addEventListener('play',update);
+movie.addEventListener('seeked',()=>{if(movie.paused)update()});
+movie.addEventListener('ended',()=>{if(looping&&selected>=0)seekAndPlay(cuts[selected].loopStart)});
+</script>
+</body>
+</html>

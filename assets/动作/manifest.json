@@ -1,0 +1,519 @@
+{
+  "schema_version": 1,
+  "joint_names": [
+    "pelvis",
+    "spine",
+    "neck",
+    "head",
+    "shoulder_L",
+    "elbow_L",
+    "wrist_L",
+    "shoulder_R",
+    "elbow_R",
+    "wrist_R",
+    "hip_L",
+    "knee_L",
+    "ankle_L",
+    "toe_L",
+    "hip_R",
+    "knee_R",
+    "ankle_R",
+    "toe_R"
+  ],
+  "skeleton_edges": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      0,
+      14
+    ],
+    [
+      14,
+      15
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      16,
+      17
+    ]
+  ],
+  "coordinate_system": "metres, Y up, +Z forward, +X anatomical left. First pelvis XZ at origin. CMU and 100STYLE normalized to 0.8 m hip-to-ankle chain; scale is approximate.",
+  "clips": [
+    {
+      "id": "q_idle_loop",
+      "name": "静立等待",
+      "file": "q_idle_loop.npz",
+      "preview": "previews/q_idle_loop.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 61,
+      "duration_seconds": 2.5,
+      "root_displacement_m": 0.0001,
+      "root_displacement_xz_m": [
+        0.0,
+        -0.0001
+      ],
+      "tags": [
+        "idle"
+      ],
+      "origin": "existing"
+    },
+    {
+      "id": "q_idle_talking_loop",
+      "name": "站立交谈",
+      "file": "q_idle_talking_loop.npz",
+      "preview": "previews/q_idle_talking_loop.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 71,
+      "duration_seconds": 2.9167,
+      "root_displacement_m": 0.0,
+      "root_displacement_xz_m": [
+        -0.0,
+        -0.0
+      ],
+      "tags": [
+        "talk",
+        "upper_body"
+      ],
+      "origin": "existing"
+    },
+    {
+      "id": "q_interact",
+      "name": "向前伸手",
+      "file": "q_interact.npz",
+      "preview": "previews/q_interact.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 49,
+      "duration_seconds": 2.0,
+      "root_displacement_m": 0.0,
+      "root_displacement_xz_m": [
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "reach"
+      ],
+      "origin": "existing"
+    },
+    {
+      "id": "q_pickup_table",
+      "name": "俯身拾取",
+      "file": "q_pickup_table.npz",
+      "preview": "previews/q_pickup_table.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 21,
+      "duration_seconds": 0.8333,
+      "root_displacement_m": 0.0,
+      "root_displacement_xz_m": [
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "reach",
+        "pickup"
+      ],
+      "origin": "existing"
+    },
+    {
+      "id": "q_walk_loop",
+      "name": "普通步行",
+      "file": "q_walk_loop.npz",
+      "preview": "previews/q_walk_loop.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 33,
+      "duration_seconds": 1.3333,
+      "root_displacement_m": 0.0,
+      "root_displacement_xz_m": [
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "walk",
+        "loop"
+      ],
+      "origin": "existing"
+    },
+    {
+      "id": "q_walk_formal_loop",
+      "name": "从容步行",
+      "file": "q_walk_formal_loop.npz",
+      "preview": "previews/q_walk_formal_loop.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 33,
+      "duration_seconds": 1.3333,
+      "root_displacement_m": 0.0,
+      "root_displacement_xz_m": [
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "walk",
+        "loop"
+      ],
+      "origin": "existing"
+    },
+    {
+      "id": "q_dance_loop",
+      "name": "循环舞步",
+      "file": "q_dance_loop.npz",
+      "preview": "previews/q_dance_loop.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 25,
+      "duration_seconds": 1.0,
+      "root_displacement_m": 0.0,
+      "root_displacement_xz_m": [
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "dance",
+        "loop"
+      ],
+      "origin": "new_extraction"
+    },
+    {
+      "id": "q_sitting_enter",
+      "name": "坐下",
+      "file": "q_sitting_enter.npz",
+      "preview": "previews/q_sitting_enter.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 32,
+      "duration_seconds": 1.2917,
+      "root_displacement_m": 0.245,
+      "root_displacement_xz_m": [
+        -0.0025,
+        -0.245
+      ],
+      "tags": [
+        "sit",
+        "transition"
+      ],
+      "origin": "new_extraction"
+    },
+    {
+      "id": "q_sitting_exit",
+      "name": "起身",
+      "file": "q_sitting_exit.npz",
+      "preview": "previews/q_sitting_exit.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 25,
+      "duration_seconds": 1.0,
+      "root_displacement_m": 0.2451,
+      "root_displacement_xz_m": [
+        0.0026,
+        0.2451
+      ],
+      "tags": [
+        "stand",
+        "transition"
+      ],
+      "origin": "new_extraction"
+    },
+    {
+      "id": "q_sitting_idle_loop",
+      "name": "坐姿等待",
+      "file": "q_sitting_idle_loop.npz",
+      "preview": "previews/q_sitting_idle_loop.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 41,
+      "duration_seconds": 1.6667,
+      "root_displacement_m": 0.0,
+      "root_displacement_xz_m": [
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "sit",
+        "idle",
+        "loop"
+      ],
+      "origin": "new_extraction"
+    },
+    {
+      "id": "q_sitting_talking_loop",
+      "name": "坐姿交谈",
+      "file": "q_sitting_talking_loop.npz",
+      "preview": "previews/q_sitting_talking_loop.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 71,
+      "duration_seconds": 2.9167,
+      "root_displacement_m": 0.0,
+      "root_displacement_xz_m": [
+        0.0,
+        0.0
+      ],
+      "tags": [
+        "sit",
+        "talk",
+        "loop"
+      ],
+      "origin": "new_extraction"
+    },
+    {
+      "id": "q_crouch_idle_loop",
+      "name": "蹲姿等待",
+      "file": "q_crouch_idle_loop.npz",
+      "preview": "previews/q_crouch_idle_loop.png",
+      "source_id": "quaternius",
+      "source_url": "https://quaternius.com/packs/universalanimationlibrary.html",
+      "license": "CC0-1.0",
+      "attribution": "Quaternius",
+      "fps": 24,
+      "frames": 71,
+      "duration_seconds": 2.9167,
+      "root_displacement_m": 0.0,
+      "root_displacement_xz_m": [
+        0.0,
+        -0.0
+      ],
+      "tags": [
+        "crouch",
+        "idle",
+        "loop"
+      ],
+      "origin": "new_extraction"
+    },
+    {
+      "id": "cmu_36_02",
+      "name": "行走转身折返",
+      "file": "cmu_36_02.npz",
+      "preview": "previews/cmu_36_02.png",
+      "source_id": "CMU",
+      "source_url": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/036/36_02.bvh",
+      "license": "CMU mocap terms",
+      "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+      "fps": 24,
+      "frames": 193,
+      "duration_seconds": 8.0,
+      "root_displacement_m": 0.5033,
+      "root_displacement_xz_m": [
+        0.5022,
+        -0.033
+      ],
+      "tags": [
+        "walk",
+        "turn",
+        "stop"
+      ],
+      "origin": "external",
+      "source_start_seconds": 6.9667
+    },
+    {
+      "id": "cmu_79_43",
+      "name": "绘画动作一",
+      "file": "cmu_79_43.npz",
+      "preview": "previews/cmu_79_43.png",
+      "source_id": "CMU",
+      "source_url": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/079/79_43.bvh",
+      "license": "CMU mocap terms",
+      "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+      "fps": 24,
+      "frames": 198,
+      "duration_seconds": 8.2083,
+      "root_displacement_m": 0.011,
+      "root_displacement_xz_m": [
+        0.0043,
+        0.0101
+      ],
+      "tags": [
+        "paint",
+        "reach",
+        "upper_body"
+      ],
+      "origin": "external",
+      "source_start_seconds": 0.0083
+    },
+    {
+      "id": "cmu_80_69",
+      "name": "绘画动作二",
+      "file": "cmu_80_69.npz",
+      "preview": "previews/cmu_80_69.png",
+      "source_id": "CMU",
+      "source_url": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/080/80_69.bvh",
+      "license": "CMU mocap terms",
+      "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+      "fps": 24,
+      "frames": 241,
+      "duration_seconds": 10.0,
+      "root_displacement_m": 0.1455,
+      "root_displacement_xz_m": [
+        0.1005,
+        0.1051
+      ],
+      "tags": [
+        "paint",
+        "reach",
+        "upper_body"
+      ],
+      "origin": "external",
+      "source_start_seconds": 3.9667
+    },
+    {
+      "id": "cmu_141_16",
+      "name": "挥手问候",
+      "file": "cmu_141_16.npz",
+      "preview": "previews/cmu_141_16.png",
+      "source_id": "CMU",
+      "source_url": "https://github.com/una-dinosauria/cmu-mocap/blob/master/data/141/141_16.bvh",
+      "license": "CMU mocap terms",
+      "attribution": "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.",
+      "fps": 24,
+      "frames": 60,
+      "duration_seconds": 2.4583,
+      "root_displacement_m": 0.0238,
+      "root_displacement_xz_m": [
+        0.0206,
+        -0.0118
+      ],
+      "tags": [
+        "wave",
+        "upper_body"
+      ],
+      "origin": "external",
+      "source_start_seconds": 0.0083
+    },
+    {
+      "id": "style_neutral_fw",
+      "name": "中性前行",
+      "file": "style_neutral_fw.npz",
+      "preview": "previews/style_neutral_fw.png",
+      "source_id": "100STYLE",
+      "source_url": "https://www.ianxmason.com/100style/",
+      "license": "CC-BY-4.0",
+      "attribution": "The 100STYLE Dataset - Ian Mason; Mason, Starke and Komura (2022).",
+      "fps": 24,
+      "frames": 97,
+      "duration_seconds": 4.0,
+      "root_displacement_m": 2.6956,
+      "root_displacement_xz_m": [
+        0.9233,
+        2.5325
+      ],
+      "tags": [
+        "walk"
+      ],
+      "origin": "external",
+      "source_start_seconds": 63.7667
+    },
+    {
+      "id": "style_neutral_sw",
+      "name": "中性侧步",
+      "file": "style_neutral_sw.npz",
+      "preview": "previews/style_neutral_sw.png",
+      "source_id": "100STYLE",
+      "source_url": "https://www.ianxmason.com/100style/",
+      "license": "CC-BY-4.0",
+      "attribution": "The 100STYLE Dataset - Ian Mason; Mason, Starke and Komura (2022).",
+      "fps": 24,
+      "frames": 97,
+      "duration_seconds": 4.0,
+      "root_displacement_m": 1.721,
+      "root_displacement_xz_m": [
+        0.0603,
+        1.7199
+      ],
+      "tags": [
+        "walk",
+        "sidestep"
+      ],
+      "origin": "external",
+      "source_start_seconds": 49.9333
+    }
+  ]
+}

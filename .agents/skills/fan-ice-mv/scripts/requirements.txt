@@ -1,0 +1,6 @@
+numpy>=1.26
+scipy>=1.11
+opencv-python-headless>=4.9
+imageio-ffmpeg>=0.5
+moderngl>=5.10
+skia-python>=120

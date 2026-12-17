@@ -1,0 +1,2 @@
+-r .agents/skills/fan-ice-mv/scripts/requirements.txt
+Pillow>=10

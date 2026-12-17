@@ -21,7 +21,7 @@ exec(fragment('acting.py','def hair_tail','def mainkeys'))
 def say(*a):print(*a,flush=True)
 def take_source():
  global S,rig,pb,ctrl,props,chains,camera,c0,actor
- bpy.ops.wm.open_mainfile(filepath=str(PUB/'制作工程/梵_肩袖修订.blend'))
+ bpy.ops.wm.open_mainfile(filepath=str(PUB/'rig/cel.blend'))
  bpy.context.preferences.filepaths.save_version=0
  S=bpy.context.scene
  rig=next(o for o in S.objects if o.type=='ARMATURE' and o.name.startswith('01 梵'));pb=rig.pose.bones
@@ -39,7 +39,7 @@ def take_source():
  S.collection.objects.link(camera);S.camera=camera;camera.rotation_mode='QUATERNION';camera.data.clip_start=.012
  # keep all approved materials; hide distant wings and floor sculptures outside this lens
  cammain=bpy.data.collections.get('07   万魔殿 · 原场景')
- for ob in cammain.objects:
+ for ob in (cammain.objects if cammain else []):
   if ob.type in ('MESH','CURVE','FONT','EMPTY')and ob.parent:
    x,y,z=ob.matrix_world.translation
    if abs(x)>7.95 or y<-4.5 or z>7.3:ob.hide_render=True
